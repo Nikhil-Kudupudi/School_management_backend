@@ -57,7 +57,6 @@ Ports (`9012` / `9011`) and the MongoDB connection string are currently hard-cod
 No environment variables are read yet. Hard-coded in `app/app.js`: server port and MongoDB URI.
 
 ## Known limitations
-- The MongoDB connection string (including credentials) is committed in both `app/app.js` files. Those credentials should be rotated and the URI moved to an environment variable.
 - Teacher passwords are stored in plain text, and `/login` does not actually verify credentials (it always responds `"true"`). Not suitable for real use.
 - No input validation, error handling, tests, or Docker setup. `School_api` has no `start` script and lists unused dependencies (swagger packages).
 - `Teacher_api` imports `mongodb` without declaring it as a dependency.
